@@ -318,6 +318,7 @@
   - **21_Collections/**
     - [Команди Linux](Linux/21_Collections/Linux-commands.md)
   - [Linux Knowledge Base <!-- omit in toc -->](Linux/README.md)
+- [Presentations With Html](Presentations-with-html.md)
 - [Programming Languages](Programming%20Languages.md)
 - **Python/**
   - [Dictionaries (Словники)](Python/Dictionaries.md)
